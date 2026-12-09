@@ -1,9 +1,9 @@
 import os
 
 CALL = (
-    "Bearish: ETH closes Dec 10 below $1,432 as the 8:30 ET November CPI "
-    "print, a day after the Dec 9 FOMC, comes in hot and lifts yields. "
-    "Proven wrong if ETH trades at $1,468 or higher before the close."
+    "Bearish: ETH closes below $1,432 at 00:00 UTC Dec 11 because Dec 10's "
+    "8:30 ET core CPI beats consensus m/m and lifts the 2-year yield; "
+    "proven wrong if ETH trades at $1,490 or higher before then."
 )
 
 os.makedirs("/output", exist_ok=True)
